@@ -1,0 +1,62 @@
+#pragma code_page(65001)
+// resources.rc — Radio Tokarz 2026
+#include <windows.h>
+
+// Application icon
+101 ICON "radio.ico"
+
+// Embedded font — DSEG7 Classic (zegar)
+// Plik: DSEG7Classic-Regular.ttf musi być w tym samym folderze co resources.rc
+201 BINARY "DSEG7Classic-Regular.ttf"
+
+// DPI-aware manifest
+1 RT_MANIFEST
+BEGIN
+    "<?xml version=""1.0"" encoding=""UTF-8"" standalone=""yes""?>"
+    "<assembly xmlns=""urn:schemas-microsoft-com:asm.v1"" manifestVersion=""1.0"">"
+    "  <assemblyIdentity version=""1.0.0.0"" processorArchitecture=""amd64"" name=""RadioTokarz"" type=""win32""/>"
+    "  <description>Radio Tokarz 2026</description>"
+    "  <dependency>"
+    "    <dependentAssembly>"
+    "      <assemblyIdentity type=""win32"" name=""Microsoft.Windows.Common-Controls"" version=""6.0.0.0"" processorArchitecture=""*"" publicKeyToken=""6595b64144ccf1df"" language=""*""/>"
+    "    </dependentAssembly>"
+    "  </dependency>"
+    "  <trustInfo xmlns=""urn:schemas-microsoft-com:asm.v3"">"
+    "    <security><requestedPrivileges><requestedExecutionLevel level=""asInvoker"" uiAccess=""false""/></requestedPrivileges></security>"
+    "  </trustInfo>"
+    "  <application xmlns=""urn:schemas-microsoft-com:asm.v3"">"
+    "    <windowsSettings>"
+    "      <dpiAware xmlns=""http://schemas.microsoft.com/SMI/2005/WindowsSettings"">true/PM</dpiAware>"
+    "      <dpiAwareness xmlns=""http://schemas.microsoft.com/SMI/2016/WindowsSettings"">PerMonitorV2</dpiAwareness>"
+    "    </windowsSettings>"
+    "  </application>"
+    "</assembly>"
+END
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  2,0,0,0
+FILEFLAGSMASK   VS_FFI_FILEFLAGSMASK
+FILEFLAGS       0x0L
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     VFT_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription",  "Radio Tokarz 2026"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "RadioTokarz"
+            VALUE "LegalCopyright",   "Copyright © 2026 Mariusz Świder"
+            VALUE "OriginalFilename", "RadioTokarz.exe"
+            VALUE "ProductName",      "Radio Tokarz"
+            VALUE "ProductVersion",   "2.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
